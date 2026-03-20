@@ -1,2 +1,2 @@
-# Verilog
-My Arduino and VLSI Projects
+# Verilog project.
+This project focuses on implementing Digital Image Watermarking using VLSI design techniques. The goal is to securely embed a watermark into a digital image to protect ownership and ensure data integrity.The system combines software-based processing (Python) and hardware-level simulation (Verilog using Xilinx ISE & Cadence Genus) to achieve efficient watermark embedding and extraction.
